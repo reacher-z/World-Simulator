@@ -900,6 +900,16 @@ Jingxi Chen, Yujia Chen, Cornelia Fermuller, Yiannis Aloimonos, Wen-Sheng Chu, D
 Generative Pre-Training (GPT) represents a profound milestone in natural language processing, serving as the foundation for most of today's state-of-the-art large language models. By casting diverse understanding and generation problems into a shared token representation, GPT enables a single architecture and unified optimization loop to master heterogeneous tasks across massive corpora, giving rise to powerful foundation models for natural language. In contrast, 4D spatiotemporal vision lacks a common representational protocol: perception (such as depth and camera estimation) and generation are either handled by separate one-way pipelines or bolted together from unaligned single-modality spaces. In this work, we introduce WorldLatent, a framework that formulates a unified 4D latent space as a common protocol for both world perception and generation. Rather than relying on fragmented, task-specific models or stacked single-modality representations, our framework proposes a multimodal VAE architecture that compresses and fuses complex 4D visual appearance, geometry, and dynamics into a single structured latent representation. Within this formulation, perception and generation operate as complementary denoising processes over the same latent space, enabling one generative model to learn both capabilities simultaneously within a single training loop. Experiments across representative 4D benchmarks verify that our fused latent protocol achieves specialist-level zero-shot 4D perception, coherent 4D generation, and controllable editing from a single model. By demonstrating that diverse 4D tasks can be seamlessly unified under a shared representational protocol, our work provides a scalable foundation for general-purpose 4D spatial intelligence.
 </details>
 
+#### 22. 4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild
+Nathalie Claire Chang, Yehonathan Litman, Xiaoxuan Ma, Nicolás Ugrinovic, Fernando De la Torre, Kris Kitani, Shubham Tulsiani
+
+(Carnegie Mellon University)
+
+<details span>
+<summary><b>Abstract</b></summary>
+We present 4DAnything, a feed-forward generative model that reconstructs complete 4D object geometry, appearance, deformation, and camera-space transformation from casually captured monocular videos. While optimization-based methods can reconstruct dynamic objects from real-world videos, they require costly per-sequence optimization; conversely, feed-forward alternatives enable efficient inference, but learn only from synthetic 4D assets and do not recover the object's camera-space motion, limiting their robustness on real videos. To bridge this gap, 4DAnything adapts a pretrained single-image 3D generative model to video by introducing cross-frame information sharing during generation and decoding to reason about the complete object and its motion, and extends data-driven training to real-world videos reconstructed offline by test-time optimization. First, we preserve the pretrained 3D prior knowledge and reuse the model's self-attention to attend across frames, so that per-frame shape, appearance, and camera-space transformation stay coherent over time and regions visible in one frame inform those occluded in others. Second, the pretrained decoder is adapted to aggregate per-frame latents into a single set of canonical Gaussians and deformations, producing one consistent object with geometry and appearance correspondence across the video. Finally, to learn from diverse real-world data, we run test-time optimization offline to obtain large scale 4D pseudo-ground truth from videos in-the-wild, and use online direct preference optimization to score 4DAnything's own samples, reducing errors inherited from the pseudo-ground truth. Our method demonstrates state-of-the-art reconstruction performance on diverse sequences with complex motion, occlusions, and scene clutter, outperforming prior work on both synthetic and in-the-wild benchmarks. We will publicly release our code, model and data.
+</details>
+
 -----
 
 </details>
@@ -928,6 +938,7 @@ Generative Pre-Training (GPT) represents a profound milestone in natural languag
 | 2026 | **XM4D: 4D Reconstruction through Certifiable Geometric Optimization**  | 5 Nov 2026  |          [Link](https://arxiv.org/abs/2611.07902v1)          | -- | [Link](https://computationalrobotics.seas.harvard.edu/XM4D/) |
 | 2026 | **VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender**  | 11 Nov 2026  |          [Link](https://arxiv.org/abs/2611.15789)          | [Link](https://github.com/vibeprevisbench/vibeprevisbench) | [Link](https://vibeprevisbench.github.io/) |
 | 2026 | **WorldLatent: A Unified 4D Latent Space for World Perception and Generation**  | 23 Nov 2026  |          [Link](https://arxiv.org/abs/2611.31209v1)          | -- | [Link](https://worldlatent.github.io/) |
+| 2026 | **4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild**  | 1 Dec 2026  |          [Link](https://arxiv.org/abs/2612.02443)          | [Link](https://github.com/nathalie000/4DAnything) | [Link](https://4danything.github.io/) |
 
 <details close>
 <summary>ArXiv Papers References</summary>
@@ -1108,6 +1119,16 @@ Generative Pre-Training (GPT) represents a profound milestone in natural languag
       archivePrefix={arXiv},
       primaryClass={cs.CV},
       url={https://arxiv.org/abs/2611.31209}, 
+}
+
+@misc{chang20264danythinggeneralizablefeedforward4d,
+      title={4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild}, 
+      author={Nathalie Claire Chang and Yehonathan Litman and Xiaoxuan Ma and Nicolás Ugrinovic and Fernando De la Torre and Kris Kitani and Shubham Tulsiani},
+      year={2026},
+      eprint={2612.02443},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.02443}, 
 }
 
 ```
