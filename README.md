@@ -507,6 +507,8 @@ An open collection of state-of-the-art (SOTA), novel **Text to X (X can be every
 | 2026 | **World from Motion: Generative Dynamic Gaussian Reconstruction from Monocular Video**  | NeurIPS 2026 |          [Link](https://arxiv.org/abs/2607.01202)          | [Link](https://github.com/GradientSpaces/World-from-Motion)  | [Link](https://research.nvidia.com/labs/amri/projects/world-from-motion/)  |
 | 2026 | **Fast 4D Mesh Generation by Spatio-Temporal Attention Chains**  | NeurIPS 2026  |          [Link](https://arxiv.org/abs/2605.19786)          | --  | [Link](https://research.nvidia.com/labs/par/fast4dmesh/)  |
 | 2026 | **Plan4D: Generative Plannable 4D Worlds**  | NeurIPS 2026  |          [Link](https://arxiv.org/abs/2611.26516)          | [Link](https://github.com/AMAP-ML/plan4d)  | [Link](https://fogradio.github.io/plan4d-project/)  |
+| 2026 | **Holo4D: Holistic 4D Reconstruction as Geometric Control for Video Diffusion**  | NeurIPS 2026  |          [Link](https://arxiv.org/abs/2610.25276)          | [Link](https://github.com/NIRVANALAN/Holo4D)  | [Link](https://nirvanalan.github.io/projects/holo4d/)  |
+| 2026 | **Track4D: Representing Dense 3D Tracking for Video Diffusion Models**  | NeurIPS 2026  |          [Link](https://arxiv.org/abs/2611.15287)          | [Link](https://github.com/NIRVANALAN/Track4D)  | [Link](https://nirvanalan.github.io/projects/track4d/)  |
 
 <details close>
 <summary>Accepted Papers References</summary>
@@ -692,6 +694,20 @@ An open collection of state-of-the-art (SOTA), novel **Text to X (X can be every
                Wu, Jiahong and Chu, Xiangxiang and Zheng, Chuanxia},
   booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
   year      = {2026}
+}
+
+@article{lan2026holo4d,
+  title={Holo4D: Holistic 4D Reconstruction as Geometric Control for Video Diffusion},
+  author={Lan, Yushi and Jiang, Zeren and Namekata, Koichi and Pan, Xingang and Zheng, Chuanxia and Vedaldi, Andrea},
+  journal={arXiv preprint arXiv:2610.25276},
+  year={2026}
+}
+
+@article{lan2026track4d,
+  title={Track4d: Representing dense 3d tracking for video diffusion models},
+  author={Lan, Yushi and Jiang, Zeren and Li, Kelvin and Pan, Xingang and Zheng, Chuanxia and Vedaldi, Andrea},
+  journal={arXiv preprint arXiv:2611.15287},
+  year={2026}
 }
 
 ```
