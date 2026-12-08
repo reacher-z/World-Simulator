@@ -926,6 +926,16 @@ Nathalie Claire Chang, Yehonathan Litman, Xiaoxuan Ma, Nicolás Ugrinovic, Ferna
 We present 4DAnything, a feed-forward generative model that reconstructs complete 4D object geometry, appearance, deformation, and camera-space transformation from casually captured monocular videos. While optimization-based methods can reconstruct dynamic objects from real-world videos, they require costly per-sequence optimization; conversely, feed-forward alternatives enable efficient inference, but learn only from synthetic 4D assets and do not recover the object's camera-space motion, limiting their robustness on real videos. To bridge this gap, 4DAnything adapts a pretrained single-image 3D generative model to video by introducing cross-frame information sharing during generation and decoding to reason about the complete object and its motion, and extends data-driven training to real-world videos reconstructed offline by test-time optimization. First, we preserve the pretrained 3D prior knowledge and reuse the model's self-attention to attend across frames, so that per-frame shape, appearance, and camera-space transformation stay coherent over time and regions visible in one frame inform those occluded in others. Second, the pretrained decoder is adapted to aggregate per-frame latents into a single set of canonical Gaussians and deformations, producing one consistent object with geometry and appearance correspondence across the video. Finally, to learn from diverse real-world data, we run test-time optimization offline to obtain large scale 4D pseudo-ground truth from videos in-the-wild, and use online direct preference optimization to score 4DAnything's own samples, reducing errors inherited from the pseudo-ground truth. Our method demonstrates state-of-the-art reconstruction performance on diverse sequences with complex motion, occlusions, and scene clutter, outperforming prior work on both synthetic and in-the-wild benchmarks. We will publicly release our code, model and data.
 </details>
 
+#### 23. WorldBind: Explicit Correspondence Makes 4D Composition Easy
+Jiahan Zhang, Shaoteng Liu, Tianyu Wang, Chongjian Ge, Soo Ye Kim, Yijun Li, Yuqian Zhou, Zhifei Zhang, Haodong Li, Zhe Lin, Anand Bhattad
+
+(Johns Hopkins University, Adobe)
+
+<details span>
+<summary><b>Abstract</b></summary>
+4D composition places subjects from image and video references in a shared scene and controls their motion and the camera. Existing methods address these tasks with separate models. We observe that a pretrained video model renders reference appearance well but often struggles to match each region of a guidance video to the correct reference. Building on this observation, we introduce WorldBind, a single model for 4D composition that makes this correspondence explicit. Paired RGB and XYZ inputs make this correspondence explicit: RGB provides appearance, while shared world coordinates encoded as colors link guidance videos to reference images. We train the model on monocular videos alone with cross-time reprojection, which renders each guidance frame from content observed at other frames. This removes the copying shortcut and needs no authored controls or paired editing data. At inference, an LLM agent helps users author the 4D scene in Blender. One model performs six tasks, surpasses specialized methods on camera retargeting and motion editing, and outperforms standard fine-tuning with fewer training iterations.
+</details>
+
 -----
 
 </details>
@@ -955,6 +965,7 @@ We present 4DAnything, a feed-forward generative model that reconstructs complet
 | 2026 | **VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender**  | 11 Nov 2026  |          [Link](https://arxiv.org/abs/2611.15789)          | [Link](https://github.com/vibeprevisbench/vibeprevisbench) | [Link](https://vibeprevisbench.github.io/) |
 | 2026 | **WorldLatent: A Unified 4D Latent Space for World Perception and Generation**  | 23 Nov 2026  |          [Link](https://arxiv.org/abs/2611.31209v1)          | -- | [Link](https://worldlatent.github.io/) |
 | 2026 | **4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild**  | 1 Dec 2026  |          [Link](https://arxiv.org/abs/2612.02443)          | [Link](https://github.com/nathalie000/4DAnything) | [Link](https://4danything.github.io/) |
+| 2026 | **WorldBind: Explicit Correspondence Makes 4D Composition Easy**  | 7 Dec 2026  |          [Link](https://arxiv.org/abs/2612.11686)          | Coming Soon! | [Link](https://worldbind.github.io/) |
 
 <details close>
 <summary>ArXiv Papers References</summary>
@@ -1145,6 +1156,16 @@ We present 4DAnything, a feed-forward generative model that reconstructs complet
       archivePrefix={arXiv},
       primaryClass={cs.CV},
       url={https://arxiv.org/abs/2612.02443}, 
+}
+
+@misc{zhang2026worldbindexplicitcorrespondencemakes,
+      title={WorldBind: Explicit Correspondence Makes 4D Composition Easy}, 
+      author={Jiahan Zhang and Shaoteng Liu and Tianyu Wang and Chongjian Ge and Soo Ye Kim and Yijun Li and Yuqian Zhou and Zhifei Zhang and Haodong Li and Zhe Lin and Anand Bhattad},
+      year={2026},
+      eprint={2612.11686},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.11686}, 
 }
 
 ```
