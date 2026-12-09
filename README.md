@@ -936,6 +936,16 @@ Jiahan Zhang, Shaoteng Liu, Tianyu Wang, Chongjian Ge, Soo Ye Kim, Yijun Li, Yuq
 4D composition places subjects from image and video references in a shared scene and controls their motion and the camera. Existing methods address these tasks with separate models. We observe that a pretrained video model renders reference appearance well but often struggles to match each region of a guidance video to the correct reference. Building on this observation, we introduce WorldBind, a single model for 4D composition that makes this correspondence explicit. Paired RGB and XYZ inputs make this correspondence explicit: RGB provides appearance, while shared world coordinates encoded as colors link guidance videos to reference images. We train the model on monocular videos alone with cross-time reprojection, which renders each guidance frame from content observed at other frames. This removes the copying shortcut and needs no authored controls or paired editing data. At inference, an LLM agent helps users author the 4D scene in Blender. One model performs six tasks, surpasses specialized methods on camera retargeting and motion editing, and outperforms standard fine-tuning with fewer training iterations.
 </details>
 
+#### 24. PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction
+Yujie Guo, Lingteng Qiu, Yihui Yang, Yudong Jin, Rui Peng, Zilong Dong, Xiaowei Zhou
+
+(State Key Laboratory of CAD&CG Zhejiang University, Alibaba Token Hub Alibaba Group)
+
+<details span>
+<summary><b>Abstract</b></summary>
+On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation-wise discrete prediction prevents them from directly consolidating multi-view and temporal observations into a shared continuous, compact 4D representation, resulting in temporal flickering and redundant Gaussian primitives. Conversely, optimization-based methods achieve spatiotemporal consistency and compactness, but their costly per-scene optimization limits low-latency applications. To bridge this gap, we introduce PointSplatV2, a query-based feed-forward framework for reconstructing 4D Gaussians. Given multi-view temporal observations, PointSplatV2 first uses a multi-view image encoder to construct a latent field from the input frames. It then builds key-spatiotemporal queries that sparsely yet completely cover the spatial projection of the 4D scene at a key timestep. Each query then aggregates features from this latent field via cross-attention and directly decodes a 4D Gaussian representation. This simple yet effective formulation gathers temporal observations onto shared queries to avoid dense per-frame discrete prediction, and lets the continuous representation render stably across time. To extend this formulation to longer sequences, we introduce the Boundary-Aware Sequential Training (BAST) strategy, which enforces temporal coherence at sequence interfaces. Experiments show that PointSplatV2 outperforms the evaluated feed-forward 4D baseline in quality and compactness at low latency.
+</details>
+
 -----
 
 </details>
@@ -966,6 +976,7 @@ Jiahan Zhang, Shaoteng Liu, Tianyu Wang, Chongjian Ge, Soo Ye Kim, Yijun Li, Yuq
 | 2026 | **WorldLatent: A Unified 4D Latent Space for World Perception and Generation**  | 23 Nov 2026  |          [Link](https://arxiv.org/abs/2611.31209v1)          | -- | [Link](https://worldlatent.github.io/) |
 | 2026 | **4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild**  | 1 Dec 2026  |          [Link](https://arxiv.org/abs/2612.02443)          | [Link](https://github.com/nathalie000/4DAnything) | [Link](https://4danything.github.io/) |
 | 2026 | **WorldBind: Explicit Correspondence Makes 4D Composition Easy**  | 7 Dec 2026  |          [Link](https://arxiv.org/abs/2612.11686)          | Coming Soon! | [Link](https://worldbind.github.io/) |
+| 2026 | **PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction**  | 7 Dec 2026  |          [Link](https://arxiv.org/abs/2612.11717v1)          | [Link](https://github.com/aigc3d/PointSplatV2) | [Link](https://aigc3d.github.io/PointSplatV2/) |
 
 <details close>
 <summary>ArXiv Papers References</summary>
@@ -1166,6 +1177,15 @@ Jiahan Zhang, Shaoteng Liu, Tianyu Wang, Chongjian Ge, Soo Ye Kim, Yijun Li, Yuq
       archivePrefix={arXiv},
       primaryClass={cs.CV},
       url={https://arxiv.org/abs/2612.11686}, 
+}
+
+@article{guo2026pointsplatv2,
+      title={PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction},
+      author={Yujie Guo and Lingteng Qiu and Yihui Yang and Yudong Jin and Rui Peng and Zilong Dong and Xiaowei Zhou},
+      year={2026},
+      eprint={2612.11717},
+      archivePrefix={arXiv},
+      url={https://arxiv.org/abs/2612.11717},
 }
 
 ```
