@@ -413,6 +413,7 @@ Transformer-based Architectures.
 ## Other Related Resources
 
 ### World Model Benchmark
+* [arXiv 2026] **VGI-Bench: Probing Visual Intelligence in Video Generation Models** [[Paper](https://arxiv.org/abs/2608.19583)]
 * [NeurIPS 2026] **WorldModelBench: Judging Video Generation Models As World Models** [[Paper](https://arxiv.org/abs/2502.20694)] [[GitHub](https://github.com/WorldModelBench-Team/WorldModelBench)] [[Project Page](https://worldmodelbench-team.github.io/)]
 * [arXiv 2026] **PlayWorld: Benchmarking World Models with Agent Players over Long-Horizon Objectives** [[Paper](https://arxiv.org/abs/2608.13552)] [[GitHub](https://github.com/kxding/PlayWorld)] [[Project Page](https://kxding.github.io/project/PlayWorld/)]
 
