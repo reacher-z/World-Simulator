@@ -417,6 +417,7 @@ Transformer-based Architectures.
 * [arXiv 2026] **PlayWorld: Benchmarking World Models with Agent Players over Long-Horizon Objectives** [[Paper](https://arxiv.org/abs/2608.13552)] [[GitHub](https://github.com/kxding/PlayWorld)] [[Project Page](https://kxding.github.io/project/PlayWorld/)]
 * [arXiv 2026] **WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence** [[Paper](https://arxiv.org/abs/2612.29238)] [[GitHub](https://github.com/OpenEnvision/WorldAtlas)] [[Project Page](https://worldatlas.worldatlas-site.workers.dev/)]
 * [GitHub 2026] **Modo: An Open Simulator for Checking Whether Robot World Models Rank Policies Like Physics** [[GitHub](https://github.com/CLICKPCLICK/modo-sim)] [[Project Page](https://huggingface.co/spaces/clickpclick/modo-pusht-env)]
+* [arXiv 2026] **VGI-Bench: Probing Visual Intelligence in Video Generation Models** [[Paper](https://arxiv.org/abs/2608.19583)] [[Project Page](https://hexuan21.github.io/VGI-Bench/)]
 
 ### World Foundation Model Platform
 - [Atlas](https://www.worldlabs.ai/blog/atlas): the world's first multimodal world model that generates image and video frames with pixel-perfect camera control and reconstructs them in 3D, World Labs, Sept 1st, 2026.
